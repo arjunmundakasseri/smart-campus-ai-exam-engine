@@ -1,0 +1,5 @@
+{
+  "name": "SmartCampus AI Exam Engine",
+  "description": "An AI-powered platform for generating personalized mock exams, analyzing study materials, and tracking academic performance.",
+  "requestFramePermissions": ["microphone"]
+}
